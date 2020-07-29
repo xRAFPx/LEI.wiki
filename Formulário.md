@@ -1,7 +1,7 @@
 # Considerações iniciais
 Esta pasta é a responsável por guardar todos os ficheiros necessários para o funcionamento das _webpages_ do formulário de pedidos de intervenção e pelo envio do formulário para um email com o auxílio do _module_ **Nodemailer**. 
 
-Este projeto consiste numa aplicação **React** (cliente _front-end_) com uma conexão **Node/Express API** (_back-end_ API).
+Este projeto consiste numa aplicação **React** (cliente _front-end_) com uma conexão **Node/Express JS** (servidor _back-end_).
 
 Para que sejam instaladas as dependências da aplicação API, no terminal navegar até à pasta [backend](https://github.com/xRAFPx/LEI/tree/master/formulario/backend) e escrever `npm install`. No terminal, na pasta [inicial](https://github.com/xRAFPx/LEI/tree/master/formulario) do projeto, escrever `npm install` para instalar as dependências da aplicação cliente.
 
