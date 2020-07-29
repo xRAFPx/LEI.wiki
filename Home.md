@@ -3,4 +3,6 @@ Esta pasta é a responsável por guardar todos os ficheiros necessários para o 
 
 Este projeto consiste numa aplicação **React** (cliente _front-end_) com uma conexão **Node/Express API** (_back-end_ API).
 
-Para correr este projeto basta escrever `npm run dev` para que o _back-end_ e o _front-end_ correrem em simultâneo.
+Para que sejam instaladas as dependências da aplicação API, no terminal navegar até à pasta [backend](https://github.com/xRAFPx/LEI/tree/master/formulario/backend) e escrever `npm install`. No terminal, na pasta [inicial](https://github.com/xRAFPx/LEI/tree/master/formulario) do projeto, escrever `npm install` para instalar as dependências da aplicação cliente.
+
+Para iniciar este projeto basta escrever `npm run dev` para que o _back-end_ e o _front-end_ correrem em simultâneo.
