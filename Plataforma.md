@@ -6,3 +6,5 @@ Este projeto consiste numa aplicação **React** (cliente _front-end_) com uma c
 Para que sejam instaladas as dependências da aplicação API, no terminal navegar até à pasta [backend](https://github.com/xRAFPx/LEI/tree/master/formulario/backend) e escrever `npm install`. No terminal, na pasta [inicial](https://github.com/xRAFPx/LEI/tree/master/formulario) do projeto, escrever `npm install` para instalar as dependências da aplicação cliente.
 
 Para iniciar este projeto basta escrever `npm run dev` para que o _back-end_ e o _front-end_ correrem em simultâneo.
+
+O cliente React, no _browser_, pode ser encontrado em `http://localhost:3000`. O servidor pode ser encontrado em `http://localhost:5000`.
