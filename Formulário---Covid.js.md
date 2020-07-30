@@ -1,1 +1,1 @@
-Covid.js
+O componente COVID utiliza o componente Collapsible para criar uma estrutura retrátil 
