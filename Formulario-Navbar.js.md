@@ -1,4 +1,4 @@
-* O componente Navbar compreende toda a estrutura da _navbar_ da página inicial.
+* O componente NavbarComponent compreende toda a estrutura da _navbar_ da página inicial.
 
 * A _navbar_ é constituída por um titulo (Centro Hospitalar do Porto) e por um botão Pedidos de Intervenção que é o responsável pela chamada do _popup_.
 
