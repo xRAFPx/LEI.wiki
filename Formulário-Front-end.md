@@ -11,4 +11,4 @@ O front-end está separado pelos seguintes ficheiros:
 * [Navbar.js](https://github.com/xRAFPx/LEI/blob/master/formulario/src/components/Navbar.js) - componente da _navbar_ da página inicial.
 * [NotFound.js](https://github.com/xRAFPx/LEI/blob/master/formulario/src/components/NotFound.js) - componente para uma rota que não seja definida.
 * [Popup.js](https://github.com/xRAFPx/LEI/blob/master/formulario/src/components/Popup.js) - componente responsável pelo botão e _popup_.
-* [Title.js](https://github.com/xRAFPx/LEI/blob/master/formulario/src/components/Title.js) - componente com o _header_ da página do formulário.
+* [Title.js](https://github.com/xRAFPx/LEI/blob/master/formulario/src/components/Title.js) - função com o _header_ da página do formulário.
