@@ -1,9 +1,5 @@
-O componente App é o componente inicial que utiliza
-<Navbar history={this.props.history}/>
-##       <h1>COVID-19</h1>
-      <Covid/>
+* O componente App é o componente inicial que utiliza os componentes Navbar e Covid para criar a página inicial.
 
-On lines 6 to 9, we inserted a constructor, that initializes the default state.
-On lines 11 to 16, we inserted the method callAPI() that will fetch the data from the API and store the response on this.state.apiResponse.
-On lines 18 to 20, we inserted a react lifecycle method called componentDidMount(), that will execute the callAPI() method after the component mounts.
-Last, on line 29, I used the <;p> tag to display a paragraph on our client page, with the text that we retrieved from the API.
+* A classe App não possui construtor.
+
+* O componente Navbar, ao ser chamado na linha 10, é-lhe enviada uma variável history que corresponde ao histórico da sessão. Isto permite que depois no componente Navbar seja utilizado o histórico da sessão para enviar o screenshot para a página do formulário, sem que seja preciso guardar a imagem.
