@@ -10,4 +10,4 @@
 
 [Formulário - Rota (envio do email)](https://github.com/xRAFPx/LEI/tree/master/formulario/backend/routes)
 
-[Plataforma - Rota Pedidos)]
+[Plataforma - Rota Pedidos)](https://github.com/xRAFPx/LEI/tree/master/plataforma/backend/Routes)
