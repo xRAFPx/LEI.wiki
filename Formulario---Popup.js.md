@@ -1,1 +1,5 @@
-Popup.js
+O componente PopupComponent é o responsável pelo botão Pedidos de Intervenção da página inicial, pela _popup_ de resposta ao _click_ nesse botão e pelo envio do _screenshot_ para a página do formulário.
+
+As linhas 7 à linha 18 correspondem ao construtor do componente. Os estados _open_ e _image_ são inicializados com o valor _false_ e _null_, correspondentemente. O estado _open_ corresponde ao estado de abertura da _popup_, podendo esta estar aberta (_open_) ou fechada (_close_). O estado _image_ é o correspondente à imagem do _screenshot_, tomando o seu valor quando o utilizador decide tirar um _screenshot_ ou o valor '//:0' quando o utilizador não pretende tirar um _screenshot_.
+
+De forma a que as funções desta classe têm acesso aos estados no construtor, foi utilizada o método bind() em todas as funções no construtor.
