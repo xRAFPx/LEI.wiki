@@ -1,0 +1,1 @@
+* Responsável pelos pedidos post e get para o controlo dos utilizadores.
