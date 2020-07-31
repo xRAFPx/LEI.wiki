@@ -1,0 +1,1 @@
+* Responsável pelos pedidos post e get para o controlo de SignUp e login dos utilizadores.
